@@ -1,0 +1,5 @@
+{
+  "name": "蛋仔派对 Web版",
+  "description": "一款基于 React 和 Three.js 的多人派对闯关网页游戏，包含跑跳碰撞、道具、关卡、淘汰/积分等核心体验。",
+  "requestFramePermissions": []
+}
